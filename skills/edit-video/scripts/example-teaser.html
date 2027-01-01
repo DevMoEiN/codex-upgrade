@@ -1,0 +1,16 @@
+<!doctype html><html lang="fa" dir="rtl"><meta charset="utf-8"><style>@font-face{font-family:V;src:url(font.woff2);font-weight:100 900}</style><body>
+<script src="/kit/stage.js"></script><script src="/kit/shots.js"></script><script>
+// Structure of a teaser that worked very well: quiet, silence, hit, features, false ending, burst, logo. example-music.py is its sound.
+// Learn the build-up from it. Pictures, words, order and at least three shots must be new for each subject.
+setBeat(150); look({ accent: '#8a2be2', soft: '#c084fc', font: 'V,Vazirmatn,Tahoma' });
+const P = n => `pg/${WIDE ? 'd' : 'm'}-${n}.jpg`;
+typed(0, 4, 'ساکت بودیم.'); typed(4, 8, 'چون داشتیم می‌ساختیم.'); punch(8, 11.5, ['حالا ببین.'], { push: .2 });           // black and silence until 12
+flash(B(12)); landing(12, 16, P('home'), ['این', 'یه سایت معمولی', 'نیست.']);
+wall(16, 20, ['home', 'ideas', 'prof2', 'repo', 'compete', 'devs', 'spin', 'gift', 'board', 'themes'].map(P), 'همه‌چیز توشه.');
+whips(20, 24, [[P('board'), 'بجنگ.', 260], [P('compete'), 'ببر.', 0], [P('hall'), 'قهرمان شو.', 330]]);
+punch(24, 26, ['گیر کردی؟'], { glow: '#c01436' }); landing(26, 28, P('rescue'), ['کمک داریم.'], { scroll: 80 });
+spinCard(28, 32, 'pg/card.png', ['هدیه‌ت هم', 'گنگه.']); typed(32.25, 36, 'فکر کردی تموم شد؟');
+rapid(36, 39.5, ['home', 'spin', 'prof2', 'repo', 'board', 'themes', 'ideas', 'rescue', 'compete', 'dash'].map(P));
+flash(B(43), .75, '#c9a3ff'); logoHit(39.5, 43, 52, '<svg viewBox="0 0 100 100"><path d="M50 2 92 26V74L50 98 8 74V26ZM50 14 18 32V68L50 86 82 68V32Z" fill="#fff" fill-rule="evenodd"/></svg>', [['اسم برند', 45], ['به‌زودی', 47, { y: .74, width: .4, color: '#c084fc' }]], { wall: ['home', 'ideas', 'repo', 'board', 'themes', 'devs'].map(P) });
+finish(B(52));
+</script></body></html>
