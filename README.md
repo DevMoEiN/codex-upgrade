@@ -183,11 +183,11 @@ To uninstall, restore your previous `AGENTS.md` and `config.toml` from the gener
 
 | اسکیل | کاربرد |
 | :--- | :--- |
-| `complete-feature` | توسعه کامل قابلیت‌ها |
-| `deep-analysis` | تحلیل عمیق و رفع باگ |
-| `review-own-work` | بازبینی و تست کد |
-| `edit-video` | ساخت و تدوین ویدیو |
-| `remix-music` | ساخت ریمیکس موسیقی |
+| `$complete-feature` | توسعه کامل قابلیت‌ها |
+| `$deep-analysis` | تحلیل عمیق و رفع باگ |
+| `$review-own-work` | بازبینی و تست کد |
+| `$edit-video` | ساخت و تدوین ویدیو |
+| `$remix-music` | ساخت ریمیکس موسیقی |
 
 ## 📌 نکات مهم
 
@@ -228,10 +228,21 @@ This project is unofficial and is not affiliated with or endorsed by OpenAI.
 
 **Built for developers. Designed for possibilities.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-DevMoEiN-181717?style=for-the-badge&logo=github)](https://github.com/DevMoEiN)
+[![GitHub](https://img.shields.io/badge/GitHub-DevMoEiN-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DevMoEiN)
+
+[![Developer](https://img.shields.io/badge/Developer-@itsthemoein-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/itsthemoein)
+[![Telegram Channel](https://img.shields.io/badge/Telegram-Persia_Team-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/PersiaTMChannelBackup)
+
+### 💙 Support the Project
 
 ⭐ If you find this project useful, consider giving it a star!
 
+Join our Telegram community for updates, announcements, and new projects.
+
+---
+
 **Developed with passion by Moein © 2027**
+
+**PERSIA TEAM**
 
 </div>
